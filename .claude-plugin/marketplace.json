@@ -9,7 +9,7 @@
     {
       "name": "gento",
       "source": "./",
-      "description": "幻燈 GENTO: turn a brief into a code-drawn animated short film with its own soundtrack. Nine styles, four formats, three languages."
+      "description": "幻燈 GENTO: makes a short animated film from a brief, music included. Nine styles, four formats, three languages."
     },
     {
       "name": "bunbo",
@@ -17,7 +17,7 @@
         "source": "github",
         "repo": "Shinkou777/bunbo-skill"
       },
-      "description": "文房 BUNBO: turn source material into a ready-to-post card set (Xiaohongshu long post, Japanese and English Instagram cards, captions, hashtags). Local rendering, no cloud API."
+      "description": "文房 BUNBO: makes a Xiaohongshu long post, Instagram cards in Japanese and English, captions and hashtags from your material. Everything is rendered on your own machine."
     }
   ]
 }

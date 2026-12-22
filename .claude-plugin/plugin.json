@@ -1,6 +1,6 @@
 {
   "name": "gento",
-  "description": "幻燈 GENTO: turn a brief into a code-drawn animated short film with its own soundtrack. Nine styles, four formats, three languages.",
+  "description": "幻燈 GENTO: makes a short animated film from a brief, music included. Nine styles, four formats, three languages.",
   "version": "1.3.0",
   "author": { "name": "@先進元素" },
   "homepage": "https://github.com/Shinkou777/gento",

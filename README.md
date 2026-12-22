@@ -1,16 +1,16 @@
 # 幻燈 GENTO
 
-幻燈は、素材ひとつからコードだけでショート動画を作る Claude Code スキルです。
+素材を渡すと、コードで絵を描き、音楽も作って、短い動画に仕上げる Claude Code のスキルです。
 
-幻燈是一个 Claude Code skill：给一段素材，用代码做出带配乐的动画短片。
+幻燈是 Claude Code 的一个 skill。给它一段素材，它会用代码画动画、写配乐，做成一支短片。
 
-GENTO is a Claude Code skill that turns a brief into a short animated film with its own soundtrack. Every frame is drawn on a canvas and every note is synthesized in code; there is no audio sample. Films can be pure motion graphics, or built around public-domain artworks (museum statues, paintings) that GENTO cuts out, color-grades and moves a camera across. Type `/gento` plus your brief, answer a few multiple-choice questions, and an MP4 lands on your desktop.
+GENTO is a Claude Code skill that makes a short animated film from a brief, music included. The pictures are drawn on a canvas and the music is synthesized in code, with no audio samples. Films can be pure motion graphics, or built around public-domain artworks (museum statues, paintings) that GENTO cuts out, color-grades and moves a camera across. Type `/gento` plus your brief, answer a few questions, and it saves an MP4 to your desktop.
 
 ![Riso](docs/gallery/riso.jpg)
 
 ## Styles
 
-Nine style packs. Every scene template works in every style, format and language.
+Nine style packs. You can use any scene template with any style, format or language.
 
 | Style | Look | Default music |
 |---|---|---|
@@ -73,12 +73,12 @@ GENTO reads what you already specified and asks the rest in up to three rounds: 
   <title>-sheet.jpg    contact sheet, two frames per scene
 ```
 
-To restyle, change one field in `film.json` (style, palette, format, music) and render again. Scenes are templates, so nothing else needs rewriting.
+To restyle, change one field in `film.json` (style, palette, format, music) and render again. You don't need to rewrite the scenes.
 
 ## How it works
 
-- **One clock.** Everything sits on the music's beat grid. Scenes are laid out in bars; each template schedules its picture, its sound effects and its camera hits against the same start time, so they cannot drift apart.
-- **Pure frames.** `renderAt(t)` draws any moment from `t` alone with seeded randomness, so playback, scrubbing and export produce identical frames.
+- **Timing.** Pictures, sound effects and camera moves are all timed to the beat of the music. Scenes are laid out in bars, and everything in a scene is scheduled from the same start time, so it stays in sync.
+- **Frames.** `renderAt(t)` draws any moment from `t` alone with seeded randomness, so playback, scrubbing and export give the same frames.
 - **Style packs.** A style is a palette set, a font set per language and a small set of components (background, post-processing, title, hit, seal, marker, panel, caption, word card, chapter card, HUD, ornament). Scene templates call only these components.
 - **Synthesized score.** Eleven music presets built from small instruments (kick, clap, 808, pads, e-piano, piano, marimba, koto, taiko, metal hits, a Karplus-Strong plucked lyre) with sidechain, a hand-written reverb and a soft clipper. Scenes ask for semantic sounds (`hit`, `seal`, `pop`, `ding`) and the preset decides the timbre.
 - **Build.** `film.json` + `film.js` + engine + the chosen style are concatenated into one HTML file.
@@ -95,8 +95,8 @@ GENTO is made by [ShinkoUniv](https://shinkouniv.com), the lab of Isen, who work
 
 | Tool | What it does |
 |---|---|
-| [文房 BUNBO](https://github.com/Shinkou777/bunbo-skill) | Claude Code skill: source material in, a Xiaohongshu long post plus Japanese and English Instagram cards out. Same marketplace: `/plugin install bunbo@shinkouniv` |
-| [浮子 UKI](https://github.com/Shinkou777/uki) | macOS desktop HUD that shows your Claude usage limits |
+| [文房 BUNBO](https://github.com/Shinkou777/bunbo-skill) | Claude Code skill: makes a Xiaohongshu long post and Instagram cards in Japanese and English from your material. Same marketplace: `/plugin install bunbo@shinkouniv` |
+| [浮子 UKI](https://github.com/Shinkou777/uki) | Shows your Claude usage limits on the macOS desktop |
 | [影幕 KAGEMAKU](https://github.com/Shinkou777/kagemaku) | Frosted-glass bar for macOS that hides subtitles until you want to peek |
 
 ## Credits
