@@ -25,7 +25,7 @@ async function openFilm(target) {
   let html = target;
   if (fs.statSync(target).isDirectory()) html = build(target).file;
   const exe = chromePath(); if (!exe) throw new Error('找不到 Chrome，设 CHROME_PATH');
-  const browser = await puppeteer.launch({ executablePath: exe, headless: 'new', args: ['--allow-file-access-from-files', '--disable-web-security'] });
+  const browser = await puppeteer.launch({ executablePath: exe, headless: 'new', args: ['--allow-file-access-from-files', '--disable-web-security', '--disable-features=MacAppCodeSignClone'] }); // 最后一项：不让 Mac 版 Chrome 每次启动都把自己克隆一份到硬盘
   const page = await browser.newPage();
   const errors = [];
   page.on('pageerror', e => { errors.push(e.message); console.error('页面报错', e.message); });

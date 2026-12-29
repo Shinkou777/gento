@@ -37,5 +37,5 @@ cat <<TIP
 装好了。在 Claude Code 里敲：
   /gento 你的素材，要求
 
-成品放在 ~/Desktop/幻燈/，片源在同一个文件夹的「片源」里。
+成品放在 ~/Desktop/幻燈/。片源放在 ~/DevGitRepo/gento-films/，没有 ~/DevGitRepo 就放在成品文件夹的「片源」里。
 TIP

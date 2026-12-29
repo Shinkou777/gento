@@ -54,7 +54,7 @@ command -v ffmpeg >/dev/null || echo "缺 ffmpeg：brew install ffmpeg"
 
 ```
 片名 slug：日期-主题，例如 0925-quarterly-report
-片源：~/Desktop/幻燈/<slug>/片源/（film.json + film.js）
+片源：~/DevGitRepo/gento-films/<slug>/（film.json + film.js；没有 ~/DevGitRepo 的机器放 ~/Desktop/幻燈/<slug>/片源/）
 成品：~/Desktop/幻燈/<slug>/     （MP4 + 可播放的 HTML + 联系表）
 ```
 
